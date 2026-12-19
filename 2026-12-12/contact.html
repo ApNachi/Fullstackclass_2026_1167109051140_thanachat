@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ธนชาต จิตดี | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <span class="logo">Nachi</span>
+    <nav>
+      <a href="index.html">Profile</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="block">
+      <h2>Contact</h2>
+      <p class="muted">กรอกข้อมูลให้ครบทุกช่อง แล้วกดส่งข้อความ</p>
+
+      <form id="contactForm" novalidate>
+        <label for="name">ชื่อ</label>
+        <input type="text" id="name" name="name" placeholder="ชื่อของคุณ">
+        <small class="error" id="nameError"></small>
+
+        <label for="email">อีเมล</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+        <small class="error" id="emailError"></small>
+
+        <label for="subject">หัวข้อ</label>
+        <input type="text" id="subject" name="subject" placeholder="หัวข้อที่ต้องการติดต่อ">
+        <small class="error" id="subjectError"></small>
+
+        <label for="message">ข้อความ</label>
+        <textarea id="message" name="message" rows="5" placeholder="พิมพ์ข้อความ..."></textarea>
+        <small class="error" id="messageError"></small>
+
+        <button type="submit" class="btn">ส่งข้อความ</button>
+      </form>
+    </section>
+
+    <section class="block">
+      <h2>Other channels</h2>
+      <ul class="info">
+        <li><span>Email</span><a href="mailto:angpaojitdee49@gmail.com">angpaojitdee49@gmail.com</a></li>
+        <li><span>GitHub</span><a href="https://github.com/ApNachi" target="_blank" rel="noopener">github.com/ApNachi</a></li>
+        <li><span>Instagram</span><a href="https://www.instagram.com/ap_jitt_/" target="_blank" rel="noopener">@ap_jitt_</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 ธนชาต จิตดี</footer>
+  <script src="script.js"></script>
+</body>
+</html>
